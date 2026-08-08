@@ -4,7 +4,7 @@ An event-driven backend microservice for managing order lifecycle, built to demo
 
 ## Why this project
 
-Built as a portfolio piece to demonstrate the same patterns used in production fintech systems: partitioned Kafka topics for ordered event delivery, cache-aside reads to reduce DB load, optimistic locking to prevent lost updates under concurrent writes, and a strict state machine so an order can never move through an invalid transition.
+Partitioned Kafka topics for ordered event delivery, cache-aside reads to reduce DB load, optimistic locking to prevent lost updates under concurrent writes, and a strict state machine so an order can never move through an invalid transition.
 
 ## Architecture
 
